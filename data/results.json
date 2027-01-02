@@ -13177,6 +13177,18 @@
    "verified": true,
    "winner": "home"
   },
+  "95222a98-04a5-4d97-865f-e5f4ff89e667": {
+   "awayMp": "7bdb83ca-e257-431c-8e3c-28e6d2c15cd8",
+   "awayScore": 50,
+   "date": "2027-01-01",
+   "forfeit": false,
+   "homeMp": "d627010f-8cc6-4595-9671-4456885d7143",
+   "homeScore": 57,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
+  },
   "95252830-d64e-4368-bbcf-339fcb93d203": {
    "awayMp": "19a06000-eb9d-4b8e-9c18-19fca004fd30",
    "awayScore": 48,
@@ -13269,6 +13281,21 @@
    "source": "scores-page",
    "state": "applied",
    "winner": "home"
+  },
+  "9625aa59-d265-425d-8758-b45bbd5772bf": {
+   "awayMp": "ba18ba03-8aee-4801-85cb-87248caba3da",
+   "awayScore": 67,
+   "date": "2027-01-01",
+   "forfeit": false,
+   "gameId": "ky26-x490",
+   "gameType": "non-conference",
+   "homeMp": "1a5b14b4-035d-404e-91bd-f2254e287e5b",
+   "homeScore": 20,
+   "neutral": false,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "away"
   },
   "96647fbc-ed0d-4d7b-b16e-9203b7ca3598": {
    "awayMp": "493a7c03-17c9-48f1-a8bb-fbb0b9364256",
@@ -16499,6 +16526,18 @@
    "state": "applied",
    "winner": "home"
   },
+  "b876e64b-64ff-4372-8c7f-dfecda41a81f": {
+   "awayMp": "b11d19b7-1356-443e-a5ef-3257835341d0",
+   "awayScore": 53,
+   "date": "2027-01-01",
+   "forfeit": false,
+   "homeMp": "7bfd7955-5184-4b6c-9dfe-ef2d1c105ac6",
+   "homeScore": 61,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "home"
+  },
   "b884e6fe-6e17-414d-95f2-fdcc41c61af0": {
    "awayMp": "106c199e-50fa-4fb8-98bc-4c72ed9ad4a0",
    "awayScore": 46,
@@ -17200,6 +17239,21 @@
    "neutral": null,
    "source": "scores-page",
    "state": "unlisted",
+   "winner": "home"
+  },
+  "bed2aa63-0061-44df-a0d6-0b01fc07d0f2": {
+   "awayMp": "d839f348-0713-4cee-8b8e-0a8d7da8c467",
+   "awayScore": 43,
+   "date": "2027-01-01",
+   "forfeit": false,
+   "gameId": "ky26-x491",
+   "gameType": "non-conference",
+   "homeMp": "390a297b-af01-4285-b758-2906152c00b1",
+   "homeScore": 71,
+   "neutral": false,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
    "winner": "home"
   },
   "beec8344-b8a9-411e-a91e-b7001a787c54": {
